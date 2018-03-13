@@ -20,3 +20,7 @@ Strain | Replicates/Treatment | User | Growth conditions
 E. coli LMG 2092 | 1,2,3 | CGT | NB, 28°C 120rmp
 E. coli LMG 2092 | 1,2,3 | CGT | LB, 28°C 120rmp
 E. coli LMG 2092 | 1 | CGT | LB, 28°C 120rmp
+
+## Procedure
+For each dataset, we will look at the spectra, preprocess. We then will cut the peak at $\sim 1000~\text{cm}^{-1}$ (suspicious). Next, we will make dendrograms and cut at a height that will allow us to see the plots well. Then we will plot the spectra of each cluster.
+Finally, we will use random forests (RF) to select the most relevant peaks for classification. We will also use the algorithm VSURF. Here, we will use the code from `RandomForest_RamanVariability`.
